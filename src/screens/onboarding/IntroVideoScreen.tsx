@@ -15,19 +15,16 @@ interface Props {
 }
 
 const INTRO_SLIDES = [
-  require('../../../assets/images/onboarding/LIF-Splash-1.png'),
-  require('../../../assets/images/onboarding/LIF-Splash-2.png'),
-  require('../../../assets/images/onboarding/LIF-Splash-3.png'),
-  require('../../../assets/images/onboarding/LIF-Splash-4.png'),
-  require('../../../assets/images/onboarding/LIF-Splash-5.png'),
-  require('../../../assets/images/onboarding/LIF-Splash-6.png'),
-  require('../../../assets/images/onboarding/LIF-Splash-7.png'),
-  require('../../../assets/images/onboarding/LIF-Splash-8.png'),
-  require('../../../assets/images/onboarding/LIF-Splash-9.png'),
+  require('../../../assets/images/LIF-Splash-1.png'),
+  require('../../../assets/images/LIF-Splash-2.png'),
+  require('../../../assets/images/LIF-Splash-3.png'),
+  require('../../../assets/images/LIF-Splash-4.png'),
+  require('../../../assets/images/LIF-Splash-5.png'),
+  require('../../../assets/images/LIF-Splash-6.png'),
 ];
 
 const { width, height } = Dimensions.get('window');
-const SLIDE_DURATION = 2500; // 2.5 segundos por slide
+const SLIDE_DURATION = 3000; // 3 segundos por slide
 
 export default function IntroVideoScreen({ onFinish }: Props) {
   const [currentSlide, setCurrentSlide] = useState(0);
