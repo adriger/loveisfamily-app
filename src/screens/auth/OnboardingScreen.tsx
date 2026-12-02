@@ -28,45 +28,15 @@ const slides: Slide[] = [
   },
   {
     id: '1',
-    image: require('../../../assets/onboarding/splash-1.png'),
-    heading: 'Encuentra familias con quienes compartir',
-    body: 'Conecta con familias cerca de ti que disfrutan las mismas actividades.',
+    image: require('../../../assets/onboarding/LIF-Splash-2.png'),
   },
   {
     id: '2',
-    image: require('../../../assets/onboarding/splash-2.png'),
-    heading: 'Del chat al parque, a la mesa, a la vida.',
-    body: 'Chatea, organiza planes y construye amistades reales.',
+    image: require('../../../assets/onboarding/LIF-Splash-3.png'),
   },
   {
     id: '3',
-    image: require('../../../assets/onboarding/splash-3.png'),
-    heading: 'Un espacio seguro para tu familia',
-    body: 'Tú decides con quién conectar y qué compartir. Siempre en control.',
-  },
-  {
-    id: '4',
-    image: require('../../../assets/onboarding/splash-4.png'),
-  },
-  {
-    id: '5',
-    image: require('../../../assets/onboarding/splash-5.png'),
-  },
-  {
-    id: '6',
-    image: require('../../../assets/onboarding/splash-6.png'),
-  },
-  {
-    id: '7',
-    image: require('../../../assets/onboarding/splash-7.png'),
-  },
-  {
-    id: '8',
-    image: require('../../../assets/onboarding/splash-8.png'),
-  },
-  {
-    id: '9',
-    image: require('../../../assets/onboarding/splash-9.png'),
+    image: require('../../../assets/onboarding/LIF-Splash-4.png'),
   },
 ];
 
